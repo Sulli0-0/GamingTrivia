@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Trivia - Play</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Gaming Trivia</h1>
+        <a href="index.html">Main Menu</a>
+    </header>
+
+    <main class="triviaPage">
+
+        <div class="triviaLayout">
+
+            <div class="triviaContent">
+
+                <p id="questionCounter">Question 1 of 10</p>
+
+                <div class="progressBar">
+                    <div id="progress"></div>
+                </div>
+
+                <section class="questionBox">
+                    <h2 id="questionText">
+                        Question 1
+                    </h2>
+                </section>
+
+                <form id="triviaForm">
+
+                    <div class="answers">
+
+                        <label class="answer">
+                            <input type="radio" name="answer" value="0" required>
+                            <span id="answerA">1</span>
+                        </label>
+
+                        <label class="answer">
+                            <input type="radio" name="answer" value="1">
+                            <span id="answerB">2</span>
+                        </label>
+
+                        <label class="answer">
+                            <input type="radio" name="answer" value="2">
+                            <span id="answerC">3</span>
+                        </label>
+
+                        <label class="answer">
+                            <input type="radio" name="answer" value="3">
+                            <span id="answerD">4</span>
+                        </label>
+
+                    </div>
+
+                    <div class="triviaButtons">
+                        <button type="submit" id="nextButton">
+                            Next Question
+                        </button>
+                    </div>
+
+                </form>
+
+            </div>
+
+            <div class="triviaImage">
+                <img id="" src="" alt="">
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Gaming Trivia</p>
+    </footer>
+    <script src="js/questions.js"></script>
+    <script src="js/trivia.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Trivia - Add Question</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Gaming Trivia</h1>
+        <a href="index.html">Main Menu</a>
+    </header>
+
+    <main class="addQuestionPage">
+
+        <section class="addQuestionBox">
+
+            <h2>Add a Question</h2>
+
+            <p>Create your own gaming trivia question.</p>
+
+            <form id="addQuestionForm">
+
+                <div class="formGroup">
+                    <label for="newQuestion">Question</label>
+                    <textarea id="newQuestion" placeholder="Enter your question..." required></textarea>
+                </div>
+
+                <div class="formAnswers">
+
+                    <div class="formGroup">
+                        <label for="newAnswerA">Answer A</label>
+                        <input type="text" id="newAnswerA" placeholder="Enter answer A" required>
+                    </div>
+
+                    <div class="formGroup">
+                        <label for="newAnswerB">Answer B</label>
+                        <input type="text" id="newAnswerB" placeholder="Enter answer B" required>
+                    </div>
+
+                    <div class="formGroup">
+                        <label for="newAnswerC">Answer C</label>
+                        <input type="text" id="newAnswerC" placeholder="Enter answer C" required>
+                    </div>
+
+                    <div class="formGroup">
+                        <label for="newAnswerD">Answer D</label>
+                        <input type="text" id="newAnswerD" placeholder="Enter answer D" required>
+                    </div>
+
+                </div>
+
+                <div class="formGroup">
+                    <label for="correctAnswer">Correct Answer</label>
+
+                    <select id="correctAnswer" required>
+                        <option value="">Select the correct answer</option>
+                        <option value="0">Answer A</option>
+                        <option value="1">Answer B</option>
+                        <option value="2">Answer C</option>
+                        <option value="3">Answer D</option>
+                    </select>
+                </div>
+
+                <button type="submit">Submit Question</button>
+
+                <p id="submitMessage"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Gaming Trivia</p>
+    </footer>
+
+</body>
+</html>

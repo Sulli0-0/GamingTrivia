@@ -1,0 +1,334 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #EDF1F9, #C4D4EF);
+    color: #182D50;
+    min-height: 100vh;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+header p {
+    font-size: 14px;
+}
+
+
+main {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.welcome {
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    color: #536989;
+    margin-bottom: 25px;
+}
+
+
+.mainMenu {
+    display: flex;
+    gap: 20px;
+}
+
+.menuTile {
+    flex: 1;
+    height: 250px;
+    background-color: white;
+    border-radius: 15px;
+    text-decoration: none;
+    color: #182D50;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.2s;
+}
+
+.menuTile h2 {
+    font-size: 20px;
+}
+
+.menuIcon {
+    font-size: 65px;
+    color: #285AB8;
+}
+
+.playTile {
+    background-color: #285AB8;
+    color: white;
+}
+
+.playTile .menuIcon {
+    color: white;
+}
+
+
+.menuTile:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px #9EAFCC;
+}
+
+
+.description {
+    margin-top: 40px;
+}
+
+.description h2 {
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.description p {
+    color: #536989;
+}
+
+
+footer {
+    margin: 40px;
+    padding-top: 15px;
+    border-top: 1px solid #9EB3D3;
+    font-size: 14px;
+    color: #536989;
+}
+
+
+@media (max-width: 600px) {
+
+    .mainMenu {
+        flex-direction: column;
+    }
+
+    .menuTile {
+        flex: none;
+        height: 180px;
+    }
+
+    header {
+        padding: 15px 20px;
+    }
+
+    main {
+        margin: 20px auto;
+    }
+}
+
+.triviaPage {
+    max-width: 1200px;
+}
+
+
+.triviaLayout {
+    display: flex;
+    gap: 30px;
+    align-items: stretch;
+}
+
+.triviaContent {
+    flex: 3;
+    min-width: 0;
+}
+
+.triviaImage {
+    flex: 2;
+    min-width: 0;
+    background-color: white;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.triviaImage img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+}
+
+
+@media (max-width: 800px) {
+
+    .triviaLayout {
+        flex-direction: column;
+    }
+
+    .triviaImage img {
+        height: 300px;
+    }
+}
+
+/* Add Question Page */
+
+.addQuestionPage {
+    max-width: 800px;
+}
+
+.addQuestionBox {
+    background-color: white;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.addQuestionBox h2 {
+    margin-top: 0;
+    font-size: 28px;
+}
+
+.addQuestionBox p {
+    color: #536989;
+}
+
+/* Question Form */
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.formGroup label {
+    font-weight: bold;
+}
+
+.formGroup input,
+.formGroup textarea,
+.formGroup select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #C4D4EF;
+    border-radius: 8px;
+    background-color: #F5F7FB;
+    color: #182D50;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.formGroup textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus,
+.formGroup select:focus {
+    outline: 2px solid #285AB8;
+}
+
+
+.formAnswers {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+#addQuestionForm button {
+    width: 100%;
+}
+
+#submitMessage {
+    text-align: center;
+}
+
+
+@media (max-width: 600px) {
+
+    .formAnswers {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .addQuestionBox {
+        padding: 20px;
+    }
+}
+
+.instructionsPage {
+    max-width: 800px;
+}
+
+.instructionsPage h2 {
+    font-size: 32px;
+}
+
+.instructionsPage p {
+    color: #536989;
+}
+
+
+.instructionBox {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 15px;
+
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.instructionBox h3 {
+    margin: 0;
+}
+
+.instructionBox p {
+    margin-bottom: 0;
+}
+
+
+.stepNumber {
+    background-color: #285AB8;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+.startButton {
+    display: block;
+    background-color: #285AB8;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 25px;
+}
+
+.startButton:hover {
+    background-color: #182D50;
+}
+
+
+@media (max-width: 600px) {
+
+    .instructionBox {
+        padding: 15px;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .stepNumber {
+        padding: 10px;
+        font-size: 16px;
+    }
+}

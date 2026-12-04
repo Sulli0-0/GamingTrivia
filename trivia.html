@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gaming Trivia - Play</title>
     <link rel="stylesheet" href="style.css">
+    <script src="js/questions.js"></script>
+    <script src="js/trivia.js"></script>
 </head>
 <body>
 
@@ -31,28 +33,28 @@
                     </h2>
                 </section>
 
-                <form id="triviaForm">
+                <form id="triviaForm" novalidate>
 
                     <div class="answers">
 
                         <label class="answer">
                             <input type="radio" name="answer" value="0" required>
-                            <span id="answerA">1</span>
+                            <span class="answerSelect"></span>
                         </label>
 
                         <label class="answer">
                             <input type="radio" name="answer" value="1">
-                            <span id="answerB">2</span>
+                            <span class="answerSelect"></span>
                         </label>
 
                         <label class="answer">
                             <input type="radio" name="answer" value="2">
-                            <span id="answerC">3</span>
+                            <span class="answerSelect"></span>
                         </label>
 
                         <label class="answer">
                             <input type="radio" name="answer" value="3">
-                            <span id="answerD">4</span>
+                            <span class="answerSelect"></span>
                         </label>
 
                     </div>
@@ -61,6 +63,8 @@
                         <button type="submit" id="nextButton">
                             Next Question
                         </button>
+
+                        <div id="answerAlert"></div>
                     </div>
 
                 </form>
@@ -68,7 +72,7 @@
             </div>
 
             <div class="triviaImage">
-                <img id="" src="" alt="">
+                <img src="">
             </div>
 
         </div>
@@ -78,8 +82,5 @@
     <footer>
         <p>Gaming Trivia</p>
     </footer>
-    <script src="js/questions.js"></script>
-    <script src="js/trivia.js"></script>
-
 </body>
 </html>

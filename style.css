@@ -233,10 +233,19 @@ footer {
 }
 
 
-.formAnswers {
+.answers {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 15px;
+    margin: 15px;
+}
+
+.triviaButtons {
+    display: flex;
+}
+
+#answerAlert {
+    color: red;
 }
 
 #addQuestionForm button {

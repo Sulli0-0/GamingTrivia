@@ -22,33 +22,38 @@
 
             <p>Create your own gaming trivia question.</p>
 
-            <form id="addQuestionForm">
+            <form id="addQuestionForm" novalidate>
 
                 <div class="formGroup">
                     <label for="newQuestion">Question</label>
-                    <textarea id="newQuestion" placeholder="Enter your question..." required></textarea>
+                    <textarea id="newQuestion" placeholder="Enter your question..."></textarea>
                 </div>
 
                 <div class="formAnswers">
 
                     <div class="formGroup">
                         <label for="newAnswerA">Answer A</label>
-                        <input type="text" id="newAnswerA" placeholder="Enter answer A" required>
+                        <input type="text" id="newAnswerA" placeholder="Enter answer A">
                     </div>
 
                     <div class="formGroup">
                         <label for="newAnswerB">Answer B</label>
-                        <input type="text" id="newAnswerB" placeholder="Enter answer B" required>
+                        <input type="text" id="newAnswerB" placeholder="Enter answer B">
                     </div>
 
                     <div class="formGroup">
                         <label for="newAnswerC">Answer C</label>
-                        <input type="text" id="newAnswerC" placeholder="Enter answer C" required>
+                        <input type="text" id="newAnswerC" placeholder="Enter answer C">
                     </div>
 
                     <div class="formGroup">
                         <label for="newAnswerD">Answer D</label>
-                        <input type="text" id="newAnswerD" placeholder="Enter answer D" required>
+                        <input type="text" id="newAnswerD" placeholder="Enter answer D">
+                    </div>
+
+                    <div class="formGroup">
+                        <label for="image">Image</label>
+                        <input type="file" id="image" accept="image/*" placeholder="Provide image">
                     </div>
 
                 </div>
